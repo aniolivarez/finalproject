@@ -83,7 +83,7 @@ section {
 }
 
 .HeroImg {
-    background: url(/images/HomeImgs/HeroImg.jpg) no-repeat center;
+    background: url(images/HomeImgs/HeroImg.jpg) no-repeat center;
     background-size: cover;
     background-position: 0% 10%;
     height: 680px;
@@ -174,7 +174,7 @@ section {
 }
 
 .MenuHero {
-    background-image: url(/images/MenuImgs/HeroImg.jpg);
+    background-image: url(images/MenuImgs/HeroImg.jpg);
     background-size: cover;
     background-position: center;
     height: 230px;
