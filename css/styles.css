@@ -1,0 +1,259 @@
+body {
+    margin: 0 auto;
+    padding: 0;
+    font-family: 'Gill Sans MT', Tahoma, Arial, sans-serif;
+    box-sizing: border-box;
+    background-color: #F2F2F2;
+    color: #181A1B;
+}
+
+.FlexContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+.BlackButton {
+    padding: 20px;
+    background-color: #181A1B;
+    border-radius: 20px;
+    border: 1px #F2F2F2 solid;
+}
+
+.BlackButton a {
+    color: #F2F2F2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.BlackButton:active {
+    background-color: #F2F2F2;
+    border: 1px #181A1B solid;
+}
+
+.BlackButton:active a {
+    color: #181A1B;
+}
+
+.Shadow {
+    box-shadow: -10px 10px 5px 0px rgba(0,0,0,0.25);
+}
+
+header {
+    background-color: #C07341;
+    box-shadow: 0 0 30px 40px #C07341;
+    height: 150px;
+    position: relative;
+    z-index: 2;
+}
+
+nav {
+    font-size: 2rem;
+    margin: 65px;
+}
+
+#NavLogo {
+    width: 180px;
+    margin: 65px;
+}
+
+nav a{
+    color:#181A1B;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 50px;
+}
+
+.ActiveNav {
+    color: #F2F2F2;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+.HeroImg {
+    background: url(/images/HomeImgs/HeroImg.jpg) no-repeat center;
+    background-size: cover;
+    background-position: 0% 10%;
+    height: 680px;
+    margin-top: -150px;
+    display: flex;
+    align-items: center;
+    color: #F2F2F2;
+    padding-left: 65px;
+    border-radius: 0 0 50px 50px;
+}
+
+.HeroTxt {
+    width: 30%;
+}
+
+.AboutContents {
+    padding: 0px;
+}
+
+.AboutImg {
+    margin: 0 auto;
+    height: 642px;
+    border-radius: 20px;
+}
+
+.AboutImg img {
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.AboutText {
+    width: 515px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.PopularContents {
+    text-align: center;
+}
+
+.MenuCard {
+    width: 410px;
+    background-color: #ECC78D;
+    justify-content: center;
+    margin: 0 auto;
+    color: #5D1C07;
+    border: #5D1C07 5px solid;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.MenuCard p {
+    padding: 0 35px 0 35px;
+    text-align: left;
+}
+
+.MenuCard img {
+    padding: 35px 35px 0 35px;
+    border-radius: 50px;
+}
+
+.EndButton {
+    margin-top: 30px;
+}
+
+.OpenHoursTable {
+    margin: 0 auto;
+}
+
+.OpenHoursTable:not(caption) {
+    width: 564px;
+    background-color: #ECC78D;
+    border: #5D1C07 5px solid;
+    border-radius: 10px;
+    text-align: center;
+    border-spacing: 0;
+}
+
+.OpenHoursTable th {
+    background-color: #C07341;
+    border: #5D1C07 1px solid;
+    color: #5D1C07;
+}
+
+.OpenHoursTable td {
+    border: #5D1C07 1px solid;
+    color: #5D1C07;
+}
+
+.MenuHero {
+    background-image: url(/images/MenuImgs/HeroImg.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #F2F2F2;
+    border-radius: 0 0 50px 50px;
+}
+
+#MenuNav {
+    text-align: center;
+}
+
+#MenuNav .BlackButton {
+    margin: 50px;
+}
+
+#FullMenu {
+    text-align: center;
+}
+
+#BlogHeading {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.BlogPosts {
+    display: flex;
+    justify-content: center;
+}
+
+.BlogArticle {
+    width: 625px;
+    margin: 0 auto;
+}
+
+#SubscribeForm {
+    text-align: center;
+}
+
+#email {
+    background-color: #ECC78D;
+    width: 890px;
+    height: 50px;
+    border: #5D1C07 5px solid;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+#email::placeholder {
+    color: #C07341;
+}
+
+#subscribe {
+    color:#F2F2F2;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #181A1B;
+    color: #F2F2F2;
+}
+
+footer div {
+    padding: 30px;
+}
+
+.FooterNav {
+    display: flex;
+    align-items: center;
+}
+
+footer ul li{
+    list-style-type: none;
+    display: inline-block;
+}
+
+footer a{
+    color:#F2F2F2;
+    text-decoration: none;
+}

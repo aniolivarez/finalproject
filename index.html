@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to Cozy Cafe!</title>
+<link rel="stylesheet" href="css/styles.css">  
+
+</head>
+
+<body>
+
+<header class='FlexContainer'>
+
+    <div class='FlexItem'>
+    <img id='NavLogo' src='images/LogoNav.png' alt='Cozy Cafe Logo'>
+    </div>
+
+    <div class='FlexItem'>
+        <nav id='NavButtons'>
+            <ul>
+                <li><a class='ActiveNav' href='index.html'>Home</a></li>
+                <li><a href='menu.html'>Menu</a></li>
+                <li><a href='blog.html'>Blog</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class='Shadow HeroImg'>
+        <div class='HeroTxt'>
+            <h1>Tagline</h1>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+                nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in 
+                reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia 
+                deserunt mollit anim id est laborum.
+            </p>
+
+            <button class='BlackButton'>
+                <a href='#ReadMoreJump'>Read More</a>
+            </button>
+        </div>
+    </section>
+
+    <section id='ReadMoreJump' class='FlexContainer AboutContents'>
+        <div class='FlexItem AboutImg Shadow'>
+            <img src='images/HomeImgs/AboutImg.jpg' alt='Image of coffee and a cheesecake slice.'>
+        </div>
+
+        <div class='FlexItem AboutText'>
+            <h2>About Cozy Cafe</h2>
+
+            <p> 
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit, sed do eiusmod  tempor 
+                incididunt ut labore et dolore magna 
+                aliqua. Ut enim ad minim  veniam, quis 
+                nostrud exercitation ullamco laboris nisi 
+                ut aliquip ex ea  commodo consequat. 
+                Duis aute irure dolor in reprehenderit in 
+                voluptate  velit esse cillum dolore eu 
+                fugiat nulla pariatur. Excepteur sint 
+                occaecat cupidatat non proident, sunt in 
+                culpa qui officia deserunt  mollit anim id 
+                est laborum.
+            </p>
+        </div>
+    </section>
+
+    <section class='PopularContents'>
+        <h2>Popular Items</h2>
+        
+        <div class='FlexContainer'>
+            <div class='FlexItem MenuCard Shadow'>
+                <img src='images/BlackCoffee.jpg' alt='A black coffee.'>
+                
+                <p><strong>Black Coffee</strong></p>
+                <p>
+                    Lorem ipsum dolor sit 
+                    amet, consectetur 
+                    adipiscing elit, sed do 
+                    eiusmod  tempor.
+                </p>
+                <p>$9.99</p>
+            </div>
+
+            <div class='FlexItem MenuCard Shadow'>
+                <img src='images/Muffin.jpg' alt='A muffin.'>
+                
+                <p><strong>Muffin</strong></p>
+                <p>
+                    Lorem ipsum dolor sit 
+                    amet, consectetur 
+                    adipiscing elit, sed do 
+                    eiusmod  tempor.
+                </p>
+                <p>$9.99</p>
+            </div>
+
+            <div class='FlexItem MenuCard Shadow'>
+                <img src='images/Croissant.jpg' alt='A croissant.'>
+                
+                <p><strong>Croissant</strong></p>
+                <p>
+                    Lorem ipsum dolor sit 
+                    amet, consectetur 
+                    adipiscing elit, sed do 
+                    eiusmod  tempor.
+                </p>
+                <p>$9.99</p>
+            </div>
+        </div>
+
+        <div class='EndButton'>
+            <button class='BlackButton'>
+                <a href='menu.html'>View Full Menu</a>
+            </button>
+        </div>
+    </section>
+
+    <section>
+        <table class='OpenHoursTable'>
+            <caption><h2>Open Hours</h2></caption>
+
+            <tr>
+                <th><strong>Days</strong></th>
+                <th><strong>Hours Open</strong></th>
+            </tr>
+
+            <tr>
+                <td>Monday</td>
+                <td>8:00 to 22:00</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>8:00 to 22:00</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>8:00 to 22:00</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>8:00 to 22:00</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>8:00 to 22:00</td>
+            </tr>
+            <tr>
+                <td>Saturday</td>
+                <td>8:00 to 22:00</td>
+            </tr>
+            <tr>
+                <td>Sunday</td>
+                <td>8:00 to 17:00</td>
+            </tr>
+        </table>
+    </section>
+</main>
+
+<footer class='FlexContainer'>
+    <div class='FlexItem FooterNav'>
+        <img src='images/LogoWhite.png' alt='Cozy Cafe Logo'>
+
+        <ul id='FooterNav'>
+            <li><a href='index.html'>Home</a></li>
+            <li><a href='menu.html'>Menu</a></li>
+            <li><a href='blog.html'>Blog</a></li>
+        </ul>
+    </div>
+
+    <div class='FlexItem'>
+        <h2>Contact</h2>
+        <p>&#x2709; cafeemail@mail.com</p>
+        <p>&#9743; (000)123-4567</p>
+        <p>&#x1F588; 123 Address Rd <br> City Location CL, 12345</p>
+    </div>
+
+    <div class='FlexItem'>
+        <h2>Open Hours</h2>
+        <p>Monday-Saturday:</p>
+        <p>8am-10pm</p>
+        <p>Sunday:</p>
+        <p>8am-5pm</p>
+    </div>
+</footer>
+
+</body>
+
+</html>

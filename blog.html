@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog</title>
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+<header class='FlexContainer'>
+    <img class='FlexItem' id='NavLogo' src='images/LogoNav.png' alt='Cozy Cafe Logo'>
+
+    <nav class='FlexItem' id='NavButtons'>
+        <ul>
+            <li><a href='index.html'>Home</a></li>
+            <li><a href='menu.html'>Menu</a></li>
+            <li><a class='ActiveNav' href='blog.html'>Blog</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <h1 id='BlogHeading'>Cozy Cafe Blog</h1>
+
+    <div class='FlexContainer BlogPosts'>
+        <article class='FlexItem BlogArticle'>
+            <img src='images/BlogImgs/BlogImg1.jpg' alt='A cup of coffee on a pile of coffee beans.'>
+            
+            <h2>Lorem Ipsum</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing 
+                elit, sed do eiusmod  tempor incididunt ut labore 
+                et dolore magna aliqua. Ut enim ad minim ven...
+            </p>
+        </article>
+
+        <article class='FlexItem BlogArticle'>
+            <img src='images/BlogImgs/BlogImg2.jpg' alt='A coffee mug on a table.'>
+            
+            <h2>Lorem Ipsum</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing 
+                elit, sed do eiusmod  tempor incididunt ut labore 
+                et dolore magna aliqua. Ut enim ad minim ven...
+            </p>
+        </article>
+    </div>
+</section>
+
+<section id='SubscribeForm'>
+    <h2>Subscribe to our emails.</h2>
+    <p>Get updated when we make a new post.</p>
+
+        <form class='SubscribeForm'>
+            <input type='email' id='email' aria-label='Enter your email address' placeholder='Enter your email address'>
+        
+            <input class='BlackButton' id='subscribe' type='submit' value='Subscribe'>
+        </form>
+</section>
+
+<footer class='FlexContainer'>
+    <div class='FlexItem FooterNav'>
+        <img src='images/LogoWhite.png' alt='Cozy Cafe Logo'>
+
+        <ul id='FooterNav'>
+            <li><a href='index.html'>Home</a></li>
+            <li><a href='menu.html'>Menu</a></li>
+            <li><a href='blog.html'>Blog</a></li>
+        </ul>
+    </div>
+
+    <div class='FlexItem'>
+        <h3>Contact</h3>
+        <p>&#x2709; cafeemail@mail.com</p>
+        <p>&#9743; (000)123-4567</p>
+        <p>&#x1F588; 123 Address Rd <br> City Location CL, 12345</p>
+    </div>
+
+    <div class='FlexItem'>
+        <h3>Open Hours</h3>
+        <p>Monday-Saturday:</p>
+        <p>8am-10pm</p>
+        <p>Sunday:</p>
+        <p>8am-5pm</p>
+    </div>
+</footer>
+
+</body>
+
+</html>
